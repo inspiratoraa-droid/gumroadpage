@@ -1,0 +1,287 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Lori Stewart</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-cream: #F9F6F0;
+            --olive-green: #3A5A40;
+            --terracotta: #BC6C25;
+            --dark-text: #2C3E35;
+            --white: #FFFFFF;
+            --card-bg: #FFFFFF;
+        }
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--dark-text);
+            line-height: 1.6;
+        }
+
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--olive-green);
+        }
+
+
+        /* Container */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+
+        /* Hero Section */
+        header {
+            padding: 80px 0 60px 0;
+            text-align: center;
+        }
+
+
+        .hero-tag {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.85rem;
+            color: var(--terracotta);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 650px;
+            margin: 0 auto 30px auto;
+            color: #556B5C;
+        }
+
+
+        /* Profile Image Placeholder */
+        .profile-img-container {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            background-color: #E2DBD0;
+            margin: 0 auto 25px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 4px solid var(--olive-green);
+            color: var(--olive-green);
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-align: center;
+            padding: 10px;
+        }
+
+
+        /* Sections */
+        section {
+            padding: 60px 0;
+            border-top: 1px solid #E2DBD0;
+        }
+
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            header h1 {
+                font-size: 2.3rem;
+            }
+        }
+
+
+        .text-content h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+
+
+        .text-content p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+
+        /* Expertise Cards */
+        .expertise-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            border-left: 4px solid var(--terracotta);
+        }
+
+
+        .card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+
+        .card p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+
+        /* CTA Section */
+        .cta-section {
+            text-align: center;
+            padding: 80px 0;
+            background-color: var(--olive-green);
+            color: var(--white);
+            border-radius: 12px;
+            margin: 60px 0;
+        }
+
+
+        .cta-section h2 {
+            color: var(--white);
+            margin-bottom: 15px;
+        }
+
+
+        .cta-section p {
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+            color: #E2DBD0;
+        }
+
+
+        .btn {
+            display: inline-block;
+            background-color: var(--terracotta);
+            color: var(--white);
+            padding: 14px 32px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+
+
+        .btn:hover {
+            background-color: #a45a1e;
+        }
+
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+
+    <div class="container">
+        <!-- Hero Section -->
+        <header>
+            <div class="profile-img-container">
+                [Your Photo Here]
+            </div>
+            <div class="hero-tag">Life Coach • Author • Educator • Wellness Entrepreneur</div>
+            <h1>Empowering Purpose, Cultivating Growth</h1>
+            <p>Bridging the gap between raw inspiration and structured execution—helping you design a life, business, and mindset rooted in intention.</p>
+            <a href="#connect" class="btn">Work With Me</a>
+        </header>
+
+
+        <!-- Main Story Section -->
+        <section>
+            <div class="about-grid">
+                <div class="text-content">
+                    <h2>Rooted in Care, Driven by Strategy</h2>
+                    <p>My journey spans diverse worlds—from nursing and classroom education to agricultural production, wellness product formulation, and business consultation.</p>
+                    <p>That multidisciplinary background taught me one vital truth: sustainable success doesn't happen by accident. It requires clear frameworks, deep personal alignment, and practical systems that turn vision into reality.</p>
+                </div>
+                <div class="text-content">
+                    <h2>More Than Just a Blueprint</h2>
+                    <p>Whether I am designing literacy curricula for young learners, formulating natural wellness products, or guiding purpose-driven entrepreneurs through the foundational stages of business creation, my mission remains the same.</p>
+                    <p>I am here to give you the structure, confidence, and tools you need to step fully into your potential and build something that lasts.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Expertise Section -->
+        <section>
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h2>Areas of Expertise</h2>
+                <p>How I help individuals and brands grow.</p>
+            </div>
+            <div class="expertise-container">
+                <div class="card">
+                    <h3>Life Coaching & Strategy</h3>
+                    <p>Helping you break through mental bottlenecks, structure your goals, and implement actionable frameworks for personal and professional evolution.</p>
+                </div>
+                <div class="card">
+                    <h3>Wellness & Product Formulation</h3>
+                    <p>Crafting natural wellness solutions and guiding entrepreneurs through product development, labeling, and production standards.</p>
+                </div>
+                <div class="card">
+                    <h3>Education & Literacy Development</h3>
+                    <p>Designing engaging phonics curricula, diagnostic tools, and structured learning programs that empower both students and educators.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Call to Action Section -->
+        <div class="cta-section" id="connect">
+            <h2>Let’s Build Something Meaningful Together</h2>
+            <p>Ready to take your ideas from ideation to creation? Explore my programs, masterclasses, and resources.</p>
+            <a href="https://yourgumroadlink.com" class="btn" target="_blank">Explore My Storefront</a>
+        </div>
+
+
+        <footer>
+            <p>&copy; 2026 Lori Stewart. All rights reserved.</p>
+        </footer>
+    </div>
+
+
+</body>
+</html>
